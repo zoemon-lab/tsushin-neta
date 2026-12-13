@@ -1,0 +1,27 @@
+{
+  "name": "ツウシンネタチョウ｜学級通信のネタ帳",
+  "short_name": "ツウシンネタチョウ",
+  "description": "ネタを記録：日付・見出し・本文・写真（端末の中で小さくして保存）・タグ（行事・授業・子どものことば・係活動・お知らせ…）・登場した子（名簿からタップ）。ネタ帳は「ネタ／次の号で使う／のせた（第○号）」で管理し、タグや言葉でさがせます。号を組",
+  "id": "/tsushin-neta/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#d97706",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
